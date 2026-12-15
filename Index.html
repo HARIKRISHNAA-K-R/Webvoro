@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="WebVoro: Custom, affordable websites crafted to bring your brand to life. Get stunning designs today!">
+  <meta name="keywords" content="WebVoro, Website Design, Custom Websites, Affordable Websites, Web Development, WebVoro Websites">
+  <meta name="author" content="WebVoro Team">
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <title>WebVoro</title>
+  <link rel="stylesheet" href="Style1.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <!-- AOS Library for Scroll Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <nav>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+  <div class="logo glow-text" data-aos="fade-down">WebVoro</div>
+  <ul class="nav-links">
+     <li><a href="index.html">Home</a></li>
+      <li><a href="services1.html">Services</a></li>
+      <li><a href="portfolio1.html">Portfolio</a></li>
+      <li><a href="priceplans1.html">Price Plans</a></li>
+      <li><a href="contact1.html">Contact</a></li>
+    </ul>
+  </ul>
+</nav>
+
+  <section class="hero" id="home" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="glow-text">Custom Websites at <span>Affordable Prices</span></h1>
+    <p data-aos="fade-up" data-aos-delay="200">Get a stunning website with a modern touch<br><br><span class="glow-text"><strong>Start With Free Trail</strong></span><br>👇</p>
+    <a href="priceplans1.html" class="btn" data-aos="fade-up">Get Started</a>
+  </section>
+
+  <section class="features" id="services">
+    <div class="feature-card glow-text" data-aos="zoom-in" data-aos-delay="100">Mobile Responsive</div>
+    <div class="feature-card glow-text" data-aos="zoom-in" data-aos-delay="200">Fast & Secure</div>
+    <div class="feature-card glow-text" data-aos="zoom-in" data-aos-delay="400">Custom Design</div>
+  </section>
+
+  <footer>
+    <p>© 2025 WebVoro. All rights reserved.</p>
+    <div class="social-icons">
+        <a href="https://github.com/webvoro" target="_blank"><i class="fab fa-github"></i></a>
+       <a href="https://www.facebook.com/profile.php?id=61576002202523" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/webvoro?igsh=MXFncDM2anh0ajJhdg==" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/webvoro-services-18136b363" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:webvoro@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script src="Script1.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: false, // Animations play only once when scrolling down
+    offset: 100, // Start animation 100px before the element enters the viewport
+    duration: 500, // Default duration
+    easing: 'ease-in-out', // Smoother animation easing
+    mirror: true // Prevents animations from replaying when scrolling up
+  });
+</script>
+</body>
+</html>

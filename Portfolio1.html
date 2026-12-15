@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio | WebVoro</title>
+  <link rel="stylesheet" href="Style1.css" />
+  <link rel="icon" href="favicon1.png" type="image/png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- AOS Library for Scroll Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <div class="logo glow-text" data-aos="fade-down">WebVoro</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services1.html">Services</a></li>
+      <li><a href="portfolio1.html">Portfolio</a></li>
+      <li><a href="priceplans1.html">Price Plans</a></li>
+      <li><a href="contact1.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="section-title glow-text">My Skills</h1>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">I specialize in creating modern, responsive websites with clean animations, fast load times, and SEO optimization. My skills include HTML, CSS, JavaScript, responsive design, and web animations.</p>
+    <div class="certificate-container" data-aos="fade-up" data-aos-delay="400">
+      <img src="Certificate.png" alt="Certificate" class="certificate-img">
+    </div>
+    <div class="portfolio-demo" data-aos="fade-up" data-aos-delay="600">
+      <h2 class="glow-text">Portfolio Website Demo</h2><br>
+      <p>Click below to check out my full personal portfolio website with more projects and experience<br>👇</p>
+      <br>
+      <a href="https://harikrishnaa.netlify.app/" class="btn" target="_blank">Visit My Portfolio</a>
+    </div>
+<div class="video-container" data-aos="fade-up" data-aos-delay="00">
+  <h3 class="glow-text" data-aos="fade-up" data-aos-delay="00">Subcribe For Updates</h3>
+  <iframe class="portfolio-video" src="https://www.youtube.com/embed/lCiOSWdVBRQ?si=3nSu-d4IpUJYrhbS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+  </section>
+
+<footer>
+    <p>© 2025 WebVoro. All rights reserved.</p>
+    <div class="social-icons">
+        <a href="https://github.com/webvoro" target="_blank"><i class="fab fa-github"></i></a>
+       <a href="https://www.facebook.com/profile.php?id=61576002202523" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/webvoro?igsh=MXFncDM2anh0ajJhdg==" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/webvoro-services-18136b363" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:webvoro@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script src="Script1.js"></script>
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: false, // Animations play only once when scrolling down
+    offset: 100, // Start animation 100px before the element enters the viewport
+    duration: 500, // Default duration
+    easing: 'ease-in-out', // Smoother animation easing
+    mirror: true // Prevents animations from replaying when scrolling up
+  });
+</script>
+</body>
+</html>
