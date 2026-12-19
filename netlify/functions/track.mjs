@@ -1,4 +1,3 @@
-
 export default async (request, context) => {
   // Accept POST requests only
   if (request.method !== "POST") {
